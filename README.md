@@ -1,2 +1,2 @@
 # Git Branching Assignment
-Status: updated on the main branch
+Status: updated on both the main and the feature branch
