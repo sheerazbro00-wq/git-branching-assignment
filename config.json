@@ -1,7 +1,7 @@
 {
   "features": {
-    "new_dashboard": false,
-    "dark_mode": true,
+    "new_dashboard": true,
+    "dark_mode": false,
     "beta_feature": false
   }
 }
