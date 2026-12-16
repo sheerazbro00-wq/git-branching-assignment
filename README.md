@@ -1,2 +1,2 @@
 # Git Branching Assignment
-Status: work in progress
+Status: updated on the feature branch
